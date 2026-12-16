@@ -1,0 +1,31 @@
+# Dependências e builds
+node_modules/
+dist/
+build/
+
+# Segredos e ambiente local
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials*.json
+
+# Saídas de execução (capturas, relatórios e bancos de teste)
+tmp/
+.tmp/
+*.log
+*.sqlite3
+test-results/
+playwright-report/
+.playwright/
+
+# Sistema e editores
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Configuração local de agentes
+.claude/settings.local.json
